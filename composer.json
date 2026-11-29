@@ -1,0 +1,15 @@
+{
+    "name": "win-11/clean-architecture-php",
+    "autoload": {
+        "psr-4": {
+            "CleanPhp\\Invoicer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abdulrahman Khaled",
+            "email": "abdokhaled1947@gmail.com"
+        }
+    ],
+    "require": {}
+}
