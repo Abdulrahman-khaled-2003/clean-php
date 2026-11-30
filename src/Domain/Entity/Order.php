@@ -7,7 +7,7 @@ use CleanPhp\Invoicer\Domain\Entity\Customer;
 class Order{
     protected Customer $customer;
     protected int $orderNumber;
-    protected int $total;
+    protected int $total = 0;
     protected string $description;
 
     public function setCustomer(Customer $customer) : static{

@@ -9,7 +9,7 @@ class Invoice{
 
     protected Order $order;
     protected DateTime $invoiceDate;
-    protected int $total;
+    protected int $total = 0;
 
     public function setOrder(Order $order) : static{
         $this->order = $order;
