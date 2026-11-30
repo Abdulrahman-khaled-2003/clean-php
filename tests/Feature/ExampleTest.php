@@ -1,0 +1,7 @@
+<?php
+
+namespace Tests\Feature;
+
+it('returns a successful response', function () {
+        expect(1)->toBe(1);
+});

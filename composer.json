@@ -1,8 +1,13 @@
 {
-    "name": "win-11/clean-architecture-php",
+    "name": "win-11/cleanphp",
     "autoload": {
         "psr-4": {
             "CleanPhp\\Invoicer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\" : "tests/"
         }
     },
     "authors": [
@@ -11,5 +16,16 @@
             "email": "abdokhaled1947@gmail.com"
         }
     ],
-    "require": {}
+    "require": {},
+    "require-dev": {
+        "pestphp/pest": "^5.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+    "test": "pest"
+}
 }
