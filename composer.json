@@ -18,7 +18,9 @@
     ],
     "require": {},
     "require-dev": {
-        "pestphp/pest": "^5.3"
+        "pestphp/pest": "^5.3",
+        "phpspec/prophecy": "^1.26",
+        "phpspec/prophecy-phpunit": "^2.5"
     },
     "config": {
         "allow-plugins": {

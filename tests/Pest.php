@@ -2,6 +2,7 @@
 
 namespace Tests;
 
+use Prophecy\PhpUnit\ProphecyTrait;
 use Tests\TestCase;
 /*
 |--------------------------------------------------------------------------
@@ -17,6 +18,7 @@ use Tests\TestCase;
 pest()->extend(TestCase::class)
     ->in('.');
 
+uses(ProphecyTrait::class)->in('Unit');
 /*
 |--------------------------------------------------------------------------
 | Expectations
