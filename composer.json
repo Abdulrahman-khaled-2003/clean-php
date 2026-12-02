@@ -16,7 +16,6 @@
             "email": "abdokhaled1947@gmail.com"
         }
     ],
-    "require": {},
     "require-dev": {
         "pestphp/pest": "^5.3",
         "phpspec/prophecy": "^1.26",
