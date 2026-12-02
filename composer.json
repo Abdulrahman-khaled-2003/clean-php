@@ -28,5 +28,8 @@
     },
     "scripts": {
     "test": "pest"
-}
+},
+    "require": {
+        "zendframework/zendframework": "^2.4"
+    }
 }
