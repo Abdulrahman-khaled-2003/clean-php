@@ -37,12 +37,12 @@ class Order{
         return $this->description;
     }
 
-    public function setTotal(int $total) : static{
+    public function setTotal(float $total) : static{
         $this->total = $total;
         return $this;
     }
 
-    public function getTotal() : int{
+    public function getTotal() : float{
         return $this->total;
     }
 
